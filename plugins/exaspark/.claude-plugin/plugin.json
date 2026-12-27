@@ -1,0 +1,28 @@
+{
+  "name": "exaspark",
+  "displayName": "ExaSpark",
+  "version": "1.0.0",
+  "description": "Build, launch and run websites and Android apps from your coding agent: hosting, database, sign-in, payments, domains, email, images and analytics.",
+  "author": {
+    "name": "ExaSpark"
+  },
+  "homepage": "https://exaspark.ai",
+  "repository": "https://github.com/exaspark-ai/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "database",
+    "payments",
+    "domains",
+    "android",
+    "analytics"
+  ],
+  "privacyPolicyUrl": "https://exaspark.ai/privacy",
+  "mcpServers": {
+    "exaspark": {
+      "type": "http",
+      "url": "https://builder.exaspark.ai/mcp/all"
+    }
+  }
+}

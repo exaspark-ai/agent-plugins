@@ -1,0 +1,20 @@
+{
+  "name": "exaspark",
+  "interface": {
+    "displayName": "ExaSpark"
+  },
+  "plugins": [
+    {
+      "name": "exaspark",
+      "source": {
+        "source": "local",
+        "path": "./plugins/exaspark"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

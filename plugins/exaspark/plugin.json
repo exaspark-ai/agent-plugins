@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "exaspark",
+  "version": "1.0.0",
+  "description": "Build, launch and run websites and Android apps from your coding agent: hosting, database, sign-in, payments, domains, email, images and analytics.",
+  "author": {
+    "name": "ExaSpark"
+  },
+  "homepage": "https://exaspark.ai",
+  "repository": "https://github.com/exaspark-ai/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "database",
+    "payments",
+    "domains",
+    "android",
+    "analytics"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ExaSpark",
+        "shortDescription": "Launch and run your business",
+        "longDescription": "ExaSpark hosts your project and gives it what a business needs: a database, sign-in, file storage, Stripe payments, its own domain, email, images, video and analytics. Ask your agent to put a site online, add a sign-up, sell a monthly plan or find out why fewer people ordered, and it does the work in your ExaSpark account.",
+        "developerName": "ExaSpark",
+        "category": "Developer Tools",
+        "websiteURL": "https://exaspark.ai",
+        "supportURL": "https://exaspark.ai/contact",
+        "privacyPolicyURL": "https://exaspark.ai/privacy",
+        "termsOfServiceURL": "https://exaspark.ai/terms",
+        "defaultPrompt": [
+          "Put this project online",
+          "Add a sign-up with Google",
+          "Sell a monthly plan for $19"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

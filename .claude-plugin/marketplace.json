@@ -1,0 +1,14 @@
+{
+  "name": "exaspark",
+  "owner": {
+    "name": "ExaSpark"
+  },
+  "description": "Official ExaSpark plugins",
+  "plugins": [
+    {
+      "name": "exaspark",
+      "source": "./plugins/exaspark",
+      "description": "Build, launch and run websites and Android apps from your coding agent: hosting, database, sign-in, payments, domains, email, images and analytics."
+    }
+  ]
+}
